@@ -1429,5 +1429,41 @@
     "found_date": "2026-12-11",
     "id": "1c9e89d1205b",
     "status": "new"
+  },
+  {
+    "entity": "Morris Plains School District",
+    "title": "HVAC Maintenance and Repair New Jersey Calendar Published 12/14/2026 Clock Closing 01/07/2027",
+    "link": "http://www.morriscountybidsystem.com/",
+    "source_url": "http://www.morriscountybidsystem.com/",
+    "found_date": "2026-12-16",
+    "id": "3bdb5304214b",
+    "status": "new"
+  },
+  {
+    "entity": "Morris Plains School District",
+    "title": "HVAC Maintenance and Repair",
+    "link": "http://www.morriscountybidsystem.com/new-jersey/solicitations/open-bids/HVAC-Maintenance-and-Repair/0000446410?purchasingGroupId=8405151&origin=1",
+    "source_url": "http://www.morriscountybidsystem.com/",
+    "found_date": "2026-12-16",
+    "id": "14f888c029ac",
+    "status": "new"
+  },
+  {
+    "entity": "Morris County Cooperative Pricing Council",
+    "title": "HVAC Maintenance and Repair New Jersey Calendar Published 12/14/2026 Clock Closing 01/07/2027",
+    "link": "http://www.morriscountybidsystem.com/new-jersey/solicitations/open-bids",
+    "source_url": "http://www.morriscountybidsystem.com/new-jersey/solicitations/open-bids",
+    "found_date": "2026-12-16",
+    "id": "7ab8d611d891",
+    "status": "new"
+  },
+  {
+    "entity": "Morris County Cooperative Pricing Council",
+    "title": "HVAC Maintenance and Repair",
+    "link": "http://www.morriscountybidsystem.com/new-jersey/solicitations/open-bids/HVAC-Maintenance-and-Repair/0000446410?purchasingGroupId=8405151&origin=1",
+    "source_url": "http://www.morriscountybidsystem.com/new-jersey/solicitations/open-bids",
+    "found_date": "2026-12-16",
+    "id": "637a257b79c4",
+    "status": "new"
   }
 ]
